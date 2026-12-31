@@ -17,4 +17,6 @@ Two ways to contribute:
 }
 ```
 
+`tools/chunker_results.json` holds the full v0.2.0 chunker x retriever metrics (per use case and overall).
+
 Say how you chunked the PDFs and which model or retriever you used. Keep every question in the score. Do not edit `questions.jsonl` or `chunks.jsonl` to fit your tool.

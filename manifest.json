@@ -699,5 +699,5 @@
   "note": "Each PDF under docs/ is a trimmed excerpt of the official document (pages kept are listed per entry). Full official PDFs are at url; fetch them with scripts/fetch_full.py.",
   "total_bytes": 14463589,
   "trim_method": "pypdf page subset (first page..pages_kept); original text layer preserved.",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }
