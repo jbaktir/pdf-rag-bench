@@ -7,3 +7,11 @@
 - Only add a document whose licence or public-domain basis allows redistribution. If not, leave the entry marked `not_redistributed` with the link instead.
 - `scripts/fetch_full.py` respects polite user agents and rate limits. Do not remove them.
 - Update `CHANGELOG.md` under Unreleased for visible changes.
+
+## Going-forward rules (public repos)
+
+- Small commits over time; one concern per commit.
+- Avoid same-day multi-repo bursts when possible.
+- Every public number needs a reproducible command in the repo.
+- No personal data in public repos; run the gate check before commit.
+- README first screen has what it is, a quickstart, and the honest limits link.
