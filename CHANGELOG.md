@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Nothing yet.
+- README "Related repos" section linking chunk-graph and tinyrag.
 
 ## v0.2.0 — 2026-12-31
 

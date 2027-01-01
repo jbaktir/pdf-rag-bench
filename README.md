@@ -101,6 +101,13 @@ Add your row here or in `tools/` with a small JSON result (`tools/README.md`).
 
 Full per-use-case tables for every chunker and retriever are in `RESULTS.md`. Do not hide the weak spots: plain BM25 beats dense on `deterministic_paragraph`, fixed windows are best here even though they have only 41 chunks, and `llm-qwen4` is weaker partly because 6 documents have no LLM chunk and 26 source chunks were fallback chunks not copied into that file. Dense models were run on CPU (busy box) except nomic on the local service; large-model vectors are a release asset on `v0.2.0`.
 
+## Related repos
+
+- [chunk-graph](https://github.com/jbaktir/chunk-graph) builds `graph.jsonl` from the benchmark chunks.
+- [tinyrag](https://github.com/jbaktir/tinyrag) is the small graph RAG measured here. Its `tinyrag eval --docs DIR --gold GOLD.jsonl` scores recall@k and MRR.
+
+The chain: chunk-graph builds `graph.jsonl`, tinyrag answers, pdf-rag-bench measures.
+
 ## Related work
 
 - [vectara/open-rag-bench](https://github.com/vectara/open-rag-bench) — open RAG benchmark.
